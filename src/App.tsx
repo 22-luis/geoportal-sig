@@ -33,9 +33,11 @@ function App() {
   }, []);
 
   const handleMapReady = useCallback((_map: L.Map) => {
+    void _map;
   }, []);
 
   const handleSearchResult = useCallback((latlng: [number, number], _name: string) => {
+    void _name;
     setFlyTo(latlng);
     setTimeout(() => setFlyTo(null), 2000);
   }, []);
@@ -80,7 +82,7 @@ function App() {
             <div className="info-card coord-info">
               <h4>Coordenadas</h4>
               <p>EPSG:4326 - WGS 84</p>
-              <p className="coord-demo">Centro: 40.42°N, 3.75°O</p>
+              <p className="coord-demo">Centro: 13.65°N, 89.17°O</p>
             </div>
           </div>
         </aside>

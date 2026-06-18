@@ -78,7 +78,7 @@ export default function MapView({ layers, onFeatureClick, selectedBaseLayer, onM
 
   return (
     <MapContainer
-      center={[40.42, -3.75]}
+      center={[13.65, -89.17]}
       zoom={12}
       zoomControl={false}
       className="map-container"
